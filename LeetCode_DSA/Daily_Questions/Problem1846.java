@@ -5,7 +5,7 @@
 //         3.  Iterate through the array and check if the difference between the current element and the previous element is greater than 1
 //         4.  If it is, set the current element to the previous element + 1
 //         5.  Return the last element of the array as the maximum element after decreasing and rearranging
-//         6.  Time Complexity: O(nlogn) due to sorting
+//         6.  Time Complexity: O(n log n) due to sorting
 //         7.  Space Complexity: O(1) as we are modifying the array in place
 
 

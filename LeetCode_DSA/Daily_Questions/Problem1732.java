@@ -15,7 +15,7 @@ package Daily_Questions;
 
 import java.util.Arrays;
 
-public class DP_190626_1732 {
+public class Problem1732 {
     class Solution {
     public int largestAltitude(int[] gain) {
         int n=gain.length;
